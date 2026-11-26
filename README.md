@@ -9,7 +9,7 @@
 
 | # | 项目 | 状态 | 文档 | 开源 |
 |---|------|------|------|------|
-| 01 | USB-CAN FD 分析仪 | 🚧 进行中 | [设计](projects/01-usb-can-analyzer/design.md) · [实施手册](projects/01-usb-can-analyzer/implementation.md) | 待发布 |
+| 01 | USB-CAN 分析仪（经典 CAN） | 🚧 进行中 | [设计](projects/01-usb-can-analyzer/design.md) · [实施手册](projects/01-usb-can-analyzer/implementation.md) | 待发布 |
 | 02 | FOC 无刷电机驱动器 | ⚪ 未开始 | [设计](projects/02-foc-driver/design.md) | — |
 | 03 | 多节锂电池 BMS | ⚪ 未开始 | [设计](projects/03-bms/design.md) | — |
 | 04 | USB PD 可编程电源 | ⚪ 未开始 | [设计](projects/04-usb-pd-power/design.md) | — |

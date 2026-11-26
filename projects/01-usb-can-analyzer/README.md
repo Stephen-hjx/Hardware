@@ -1,8 +1,8 @@
-# 01 · USB-CAN FD 分析仪
+# 01 · USB-CAN 分析仪（经典 CAN）
 
 > 状态：🚧 进行中 · 难度 ★★☆ · 周期 1–2 周 · 成本 ~80 元
 
-把电脑变成能抓 CAN / CAN FD 总线的调试工具，固件兼容 gs_usb，插上即被 SavvyCAN / python-can 识别。
+把电脑变成能抓**经典 CAN** 总线的调试工具，固件兼容 gs_usb，插上即被 SavvyCAN / python-can 识别。
 
 ## 文档
 
@@ -11,26 +11,33 @@
 
 ## 进度
 
-- [ ] 引脚确认（CubeMX 分配，验证 PB8/PB9）
+- [x] 工具链验证（RT-Thread GCC + 便携 CMake/Ninja）
+- [x] 固件构建验证（`CANable_MKS_fw.bin`，25KB）
+- [ ] 引脚确认（CubeMX，STM32F072CBT6）
 - [ ] 原理图
 - [ ] PCB 布线与下单
 - [ ] 打样 + SMT
 - [ ] 焊接 / 上电检查
-- [ ] 固件（candleLight_fw）
-- [ ] CAN / CAN FD 测试
+- [ ] 烧录与 CAN 测试
 - [ ] 开源发布
+
+## 技术要点
+
+- MCU：**STM32F072CBT6**（USB FS + bxCAN，HSI48 免晶振）
+- 收发器：**SN65HVD230**（3.3V，经典 CAN 1Mbps）
+- 固件：candleLight_fw，目标 `CANable_MKS`
+- CAN 引脚：PB8(RX)/PB9(TX)；USB：PA11/PA12；LED：PA0/PA1
 
 ## 目录
 
 > 开工后创建：
 
 - `hardware/` — 立创EDA 导出、原理图 PDF、Gerber、BOM、坐标
-- `firmware/` — 固件源码
+- `firmware/` — 固件源码 / 构建脚本（当前在 `D:/hw_work/candleLight_fw`）
 - `test/` — 测试数据、示波器截图
 - `images/` — 实物图、装配图
 
 ## 外部链接
 
 - 立创开源平台：<!-- 待发布 -->
-- 固件仓库：<!-- 待发布 -->
-- 参考：candleLight_fw、CANable 2.0 开源硬件
+- 固件：candleLight_fw（目标 CANable_MKS）
