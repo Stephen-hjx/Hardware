@@ -9,6 +9,7 @@
 - [设计大纲](design.md) — 方案、选型、架构
 - [实施手册](implementation.md) — 引脚分配、逐模块连线、BOM、第一周计划、上电顺序
 - [数据手册速查](datasheet-cheatsheet.md) — 中文，画图不用读英文手册
+- [MCU 页问题总结](mcu-page-notes.md) — 电源/去耦问题与定稿连接表
 
 ## 进度
 
